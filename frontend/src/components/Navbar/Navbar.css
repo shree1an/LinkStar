@@ -20,12 +20,19 @@
   gap: 1.5rem;
   align-items: center;
   margin: 0;
+  padding: 0;
 }
 
 .navbar-links li a {
   color: white;
   text-decoration: none;
   font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-links li a:hover {
+  color: #2563eb; /* Blue hover */
 }
 
 .logout-btn {
@@ -35,6 +42,8 @@
   color: white;
   cursor: pointer;
   border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
 }
 
 .logout-btn:hover {

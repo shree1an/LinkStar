@@ -3,9 +3,10 @@ import './App.css'
 import { Navigate, Route, Routes } from "react-router-dom"
 import Login from './features/auth/login/login'
 import Register from './features/auth/register/register'
-import Homepage from './features/home/Homepage.jsx'
+import Homepage from './features/home/Homepage.tsx'
 import LoginGuard from './shared/guards/login.guard.js'
 import AuthGuard from './shared/guards/auth.guard.js'
+import UserProfile from './features/userProfile/UserProfile.tsx'
 
 
 function App() {
@@ -31,7 +32,18 @@ function App() {
           <Homepage />
         </AuthGuard>
       } />
+
+      <Route path='/userProfile' element = {
+        <AuthGuard>
+          <UserProfile />
+        </AuthGuard>
+      } />
+
+
     </ Routes>
+
+      
+    
   )
 }
 

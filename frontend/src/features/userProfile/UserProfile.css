@@ -1,0 +1,117 @@
+/* Container for the whole profile */
+.profile-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(203, 203, 203, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.profile-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #c0c0c0;
+}
+
+/* Profile Info (non-edit mode) */
+.profile-info p {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #c3c3c3;
+}
+
+.profile-info strong {
+  color: #ffffff;
+}
+
+/* Buttons */
+.btn {
+  cursor: pointer;
+  padding: 0.5rem 1.2rem;
+  border-radius: 5px;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.edit-btn {
+  background-color: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+  display: block;
+  margin: 1rem auto 0;
+}
+
+.edit-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Form styles */
+.profile-form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.profile-form input,
+.profile-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.profile-form input:focus,
+.profile-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+/* Buttons container inside the form */
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Save button */
+.save-btn {
+  background-color: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.save-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.cancel-btn:hover {
+  background-color: #e5e7eb;
+}
+
+/* Error message styling */
+.error-message {
+  color: #dc2626;
+  text-align: center;
+  margin: 1rem 0;
+  font-weight: 600;
+}
